@@ -1,0 +1,31 @@
+Torus Tyre Lab - End-User Licence
+
+Copyright (c) 2026 the author of Torus. All rights reserved.
+
+Torus Tyre Lab (the app, torus_tyre_run, tyre_mcp.py and the other files that come with them) is free of charge. By
+installing or using it you accept these terms.
+
+1. Use. You may install Torus Tyre Lab and use it for any purpose that is not commercial. Any commercial use of it is
+   strictly forbidden (for example in a paid service or in the development of a commercial product).
+
+   Results, videos and pictures. You may freely publish what you work out with it (figures, plots, tyre data files you
+   make) and videos, screenshots and other pictures of it, including on channels that earn from advertising. Do not
+   offer its own files with them, or link to any copy of it other than where the author publishes it.
+
+2. Not allowed, without the author's written permission:
+   a. selling Torus Tyre Lab, charging for access to it, or bundling it with anything that is sold;
+   b. sharing it anywhere other than where the author publishes it, or sharing a changed copy of any of its files;
+   c. reverse engineering, decompiling or disassembling the app or torus_tyre_run, or taking any part of them for use
+      in other software, except where the law where you live allows it in spite of this term;
+   d. sharing an early-access version (one the author gives to some people before releasing it to everyone) with
+      anyone: it is for the person who received it alone, until the author releases it to everyone.
+
+3. Other people's work. Torus Tyre Lab contains third-party software under its own licences; their notices are in
+   THIRD_PARTY_NOTICES.txt beside this file, and those licences, not these terms, apply to those parts.
+
+4. Figures. What it shows is a model's, not a measurement's. Do not rely on it for the safety of a vehicle or a person.
+
+5. No warranty. Torus Tyre Lab is given as it is, without warranty of any kind. To the fullest extent the law allows,
+   the author is not liable for any loss or damage from using it.
+
+6. Ending. These terms end at once if you break them; you must then delete Torus Tyre Lab. Sections 3 to 5 still apply.
