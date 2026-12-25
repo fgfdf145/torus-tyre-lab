@@ -6,13 +6,36 @@
 
 A live test rig for one tyre. Set its load, speed, slip angle, slip ratio, camber, pressure and road, and watch it deform, touch the road, make its forces, warm up and wear. No game and no car. The tyre is a flexible ring model.
 
+## What it shows
+
+**The tyre in 3D**, as it is deformed at that moment, lit and solid or as the model's parts. Colour it by temperature, grip or wear, magnify the deformation, slow it down or step it 1 ms at a time.
+
+**Roads**: flat, cleats, waves, a random road by ISO 8608 with stones, potholes and cracks, natural ground, or a mix of them all.
+
+![A tyre on a random road, with stones, a pothole and cracks](images/road.png)
+
+![A tyre on natural ground](images/ground.png)
+
+**A suspension**, where you want one: the wheel on a spring and a damper under a quarter of a car. It hops, leaves the road and lands.
+
+![A wheel on its suspension, rolling over cleats](images/suspension.png)
+
+**The contact patch**: pressure, shear and sliding, block by block.
+
+![The contact patch, and the load across the tread](images/contact.png)
+
+**Forces, heat and wear**: side force, aligning moment and force along the wheel as curves and over time; temperatures from the tread's skin to the gas; and maps of the whole tread. Curves can be pinned as a reference beside the next ones.
+
 ## Requirements
 
 | | Windows | Mac |
 | --- | --- | --- |
 | System | 64-bit Windows 10 or 11 (tried on Windows 11 alone so far) | macOS 11 or later (tried on macOS 27 alone so far) |
 | Processor | Intel or AMD with AVX2 | Apple silicon (M series) |
-| Graphics | Direct3D 11 | any |
+| Graphics | Direct3D 12, or Vulkan 1.3 | any |
+| Newest package | 0.3.1-beta.1 | 0.2.0-beta.1 |
+
+The pictures here are of 0.3.1-beta.1 on Windows. The Mac's package is older: no solid 3D view, suspension or Settings menu yet. [CHANGELOG.md](https://github.com/fgfdf145/torus-tyre-lab/blob/main/CHANGELOG.md) has what is new.
 
 ## Install
 
@@ -32,6 +55,8 @@ A live test rig for one tyre. Set its load, speed, slip angle, slip ratio, cambe
 
 - The conditions are on the left, the plots on the right. Panels can be moved, docked and closed.
 - With a mouse, drag a plot to move it, turn the wheel to zoom and double-click to reset it. On a Mac's trackpad, two fingers move it and a pinch zooms. The **Controls** menu lists every one, the 3D tyre's too.
+- **Settings** has the language (English, Chinese or Japanese), the units, the graphics and the 3D view's draw distance.
+- `F11` fills the screen with the window, and **Full screen** in the 3D view with the tyre alone. `Esc` comes back.
 - **Open...**, or a file dropped on the window, opens tyre data (`.ringtyre`) or a Magic Formula file (`.tir`). On a Mac, `Command+O` does too.
 - An example tyre is in the zip: `Torus road tyre.ringtyre`.
 
