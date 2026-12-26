@@ -2,7 +2,13 @@
 
 ## Not released yet
 
-- For Macs: all of 0.3.1-beta.1 and 0.3.1-beta.2, and cooler at high speed and on rough roads.
+- For Macs: all that is new since 0.2.0-beta.1, and cooler at high speed and on rough roads.
+
+## 0.3.2
+
+For Windows. The Mac's package is still 0.2.0-beta.1.
+
+- "Racetrack kerbs" in Road: the FIA's five types (Vallelunga, Melbourne, bevelled, combination, double negative), and one of your own to set. How far the tyre is on it and its grip can be set, and "Comes and goes" lets it run onto one kerb after another. Also `torus_tyre_run --kerb fia1-50`; `--help` lists them all.
 
 ## 0.3.1-beta.2
 

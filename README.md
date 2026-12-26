@@ -16,6 +16,10 @@ A live test rig for one tyre. Set its load, speed, slip angle, slip ratio, cambe
 
 ![A tyre on natural ground](images/ground.png)
 
+**Racetrack kerbs**: the FIA's five types, from the Vallelunga of 50 or 100 mm to the double negative, or one of your own.
+
+![A tyre on a Vallelunga kerb](images/kerb.png)
+
 **A suspension**, where you want one: the wheel on a spring and a damper under a quarter of a car. It hops, leaves the road and lands.
 
 ![A wheel on its suspension, rolling over cleats](images/suspension.png)
@@ -33,7 +37,7 @@ A live test rig for one tyre. Set its load, speed, slip angle, slip ratio, cambe
 | System | 64-bit Windows 10 or 11 (tried on Windows 11 alone so far) | macOS 11 or later (tried on macOS 27 alone so far) |
 | Processor | Intel or AMD with AVX2 | Apple silicon (M series) |
 | Graphics | Direct3D 12, or Vulkan 1.3 | any |
-| Newest package | 0.3.1-beta.2 | 0.2.0-beta.1 |
+| Newest package | 0.3.2 | 0.2.0-beta.1 |
 
 The pictures here are of the Windows version. The Mac's package is older: no solid 3D view, suspension or Settings menu yet. [CHANGELOG.md](https://github.com/fgfdf145/torus-tyre-lab/blob/main/CHANGELOG.md) has what is new.
 
