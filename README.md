@@ -33,9 +33,9 @@ A live test rig for one tyre. Set its load, speed, slip angle, slip ratio, cambe
 | System | 64-bit Windows 10 or 11 (tried on Windows 11 alone so far) | macOS 11 or later (tried on macOS 27 alone so far) |
 | Processor | Intel or AMD with AVX2 | Apple silicon (M series) |
 | Graphics | Direct3D 12, or Vulkan 1.3 | any |
-| Newest package | 0.3.1-beta.1 | 0.2.0-beta.1 |
+| Newest package | 0.3.1-beta.2 | 0.2.0-beta.1 |
 
-The pictures here are of 0.3.1-beta.1 on Windows. The Mac's package is older: no solid 3D view, suspension or Settings menu yet. [CHANGELOG.md](https://github.com/fgfdf145/torus-tyre-lab/blob/main/CHANGELOG.md) has what is new.
+The pictures here are of the Windows version. The Mac's package is older: no solid 3D view, suspension or Settings menu yet. [CHANGELOG.md](https://github.com/fgfdf145/torus-tyre-lab/blob/main/CHANGELOG.md) has what is new.
 
 ## Install
 

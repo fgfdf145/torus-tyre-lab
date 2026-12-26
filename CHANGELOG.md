@@ -2,7 +2,14 @@
 
 ## Not released yet
 
-- For Macs: all of 0.3.1-beta.1, and cooler at high speed and on rough roads.
+- For Macs: all of 0.3.1-beta.1 and 0.3.1-beta.2, and cooler at high speed and on rough roads.
+
+## 0.3.1-beta.2
+
+For Windows. The Mac's package is still 0.2.0-beta.1.
+
+- In Chinese and Japanese, the tyre's data, the fit's targets and the fitted parameters have names in that language. Hold the mouse over an item of the data or a target for its name in the file; the search in "Tyre Data" finds both. The files, the command line and the CSV keep their names.
+- The 3D view's colour scale, and the forces in "Now", are in that language too.
 
 ## 0.3.1-beta.1
 
